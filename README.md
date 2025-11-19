@@ -1,3 +1,4 @@
 # demo1
-this is my first repo
-author - Parth Madrewar
+This is my first repo
+<br>
+Author - Parth Madrewar
